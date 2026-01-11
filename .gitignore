@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+*.local
+.parcel-cache
+.DS_Store
+
+# Apps specific
+apps/server/src/generated/prisma
+apps/client/auto-imports.d.ts
